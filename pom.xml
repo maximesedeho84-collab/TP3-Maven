@@ -1,3 +1,16 @@
+<profiles>
+    <profile>
+        <id>sonar</id>
+        <activation>
+            <activeByDefault>true</activeByDefault>
+        </activation>
+        <properties>
+            <sonar.host.url>http://host.docker.internal:9000</sonar.host.url>
+            <sonar.projectKey>TP3-Maven</sonar.projectKey>
+        </properties>
+    </profile>
+</profiles>
+
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
